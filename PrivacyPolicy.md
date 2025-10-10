@@ -23,6 +23,34 @@ The Service Provider may use the information you provided to contact you from ti
 
 For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
 
+**Use of TelemetryDeck to analyze app usage**
+
+We use the privacy-friendly analytics service TelemetryDeck (provider: TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany) to analyze usage data. The use is based on Art. 6 para. 1 lit. b GDPR, as we require reliable and efficient tools for collecting app usage data in order to fulfill the contract with you, our customer.
+
+
+What data is transferred?
+
+The data processed by TelemetryDeck is completely anonymized and does not allow any conclusions to be drawn about personal information.
+
+The following data is collected, among other things:
+
+- an anonymized, untraceable user ID (per app installation),
+- actions defined by the app publisher (e.g., "app launched," "settings opened"),
+- a rounded timestamp (to the nearest hour),
+- device metadata (e.g., system version, app version, device type),
+- additional metadata defined by the app publisher (e.g., "number of items in the database").
+
+
+What is not stored?
+
+- No IP addresses (not in logs, not in the database),
+- No cookies or tracking technologies,
+- no persistent identifiers that could be traced back to individuals.
+
+The source code of the TelemetryDeck SDK is completely open source and available on GitHub: https://github.com/TelemetryDeck
+
+Further information on the exact data processing by TelemetryDeck can be found at: https://telemetrydeck.com/privacy and at https://telemetrydeck.com/docs/guides/privacy-faq/
+
 **Third Party Access**
 
 Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
@@ -55,7 +83,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2025-08-01
+This privacy policy is effective as of 2025-10-10
 
 **Your Consent**
 
