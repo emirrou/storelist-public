@@ -1,30 +1,16 @@
-**Privacy Policy**
+# Privacy Policy
 
-This privacy policy applies to the Storelist app (hereby referred to as "Application") for mobile devices that was created by Emir Tola (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
+This privacy policy applies to the Storelist app for mobile devices, together with any related services operated by Emir Tola (collectively, the "Application"). Emir Tola is hereby referred to as the "Service Provider".
 
-**Information Collection and Use**
+## What information does the Application obtain and how is it used?
 
-The Application collects information when you download and use it. This information may include information such as
+The Application does not collect, log, or store any personal information when you download and use it. Registration is not required. If the Application is used with an active internet connection, technical protocol data (such as your ephemeral IP address) is transmitted to facilitate network connectivity, but this data is not retained or used for tracking.
 
-*   Your device's Internet Protocol address (e.g. IP address)
-*   The pages of the Application that you visit, the time and date of your visit, the time spent on those pages
-*   The time spent on the Application
-*   The operating system you use on your mobile device
+## Does the Application collect precise real time location information of the device?
 
-The Application does not gather precise information about the location of your mobile device.
+This Application does not collect precise information about the location of your mobile device.
 
-The Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
-
-*   Geolocation Services: The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
-
-The Service Provider may use the information you provided to contact you from time to time to provide you with important information, required notices and marketing promotions.
-
-For a better experience, while using the Application, the Service Provider may require you to provide us with certain personally identifiable information. The information that the Service Provider request will be retained by them and used as described in this privacy policy.
-
-**Use of TelemetryDeck to analyze app usage**
-
+## Use of TelemetryDeck to analyze app usage
 We use the privacy-friendly analytics service TelemetryDeck (provider: TelemetryDeck GmbH, Von-der-Tann-Str. 54, 86159 Augsburg, Germany) to analyze usage data. The use is based on Art. 6 para. 1 lit. b GDPR, as we require reliable and efficient tools for collecting app usage data in order to fulfill the contract with you, our customer.
 
 
@@ -38,7 +24,7 @@ The following data is collected, among other things:
 - actions defined by the app publisher (e.g., "app launched," "settings opened"),
 - a rounded timestamp (to the nearest hour),
 - device metadata (e.g., system version, app version, device type),
-- additional metadata defined by the app publisher (e.g., "number of items in the database").
+- additional metadata defined by the app publisher (e.g., "number of list items").
 
 
 What is not stored?
@@ -51,45 +37,31 @@ The source code of the TelemetryDeck SDK is completely open source and available
 
 Further information on the exact data processing by TelemetryDeck can be found at: https://telemetrydeck.com/privacy and at https://telemetrydeck.com/docs/guides/privacy-faq/
 
-**Third Party Access**
+## Do third parties see and/or have access to information obtained by the Application?
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
+The Application does not share personal information with third parties. Only anonymized usage data is sent to TelemetryDeck, as described above.
 
-The Service Provider may disclose User Provided and Automatically Collected Information:
+## What are my opt-out rights?
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;
-*   with their trusted services providers who work on their behalf, do not have an independent use of the information we disclose to them, and have agreed to adhere to the rules set forth in this privacy statement.
+Since the Application does not collect personal information through normal use, uninstalling it simply removes the Application from your device.
 
-**Opt-Out Rights**
+If you contact the Service Provider directly or voluntarily provide information by other means, you may request deletion of that information by contacting emirrouapps@gmail.com.
 
-You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace or network.
+## Children
 
-**Data Retention Policy**
+The Application does not address anyone under the age of 13. The Service Provider does not knowingly solicit data from children or market to them. Since the Application does not collect personal information through normal use, children's data is not at risk from use of the Application alone. If you voluntarily provide personal information through other means and are under 13 years of age, your parent or guardian must provide consent on your behalf where permitted by law.
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. If you'd like them to delete User Provided Data that you have provided via the Application, please contact them at emirrouapps@gmail.com and they will respond in a reasonable time.
+## Security
 
-**Children**
+Because the Application does not collect personal data, the risk of personal data exposure is minimal. However, no security system is completely secure. The Service Provider implements reasonable safeguards to protect systems and any data it holds.
 
-The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.
+## Changes
 
-The Service Provider does not knowingly collect personally identifiable information from children. The Service Provider encourages all children to never submit any personally identifiable information through the Application and/or Services. The Service Provider encourage parents and legal guardians to monitor their children's Internet usage and to help enforce this Policy by instructing their children never to provide personally identifiable information through the Application and/or Services without their permission. If you have reason to believe that a child has provided personally identifiable information to the Service Provider through the Application and/or Services, please contact the Service Provider (emirrouapps@gmail.com) so that they will be able to take the necessary actions. You must also be at least 16 years of age to consent to the processing of your personally identifiable information in your country (in some countries we may allow your parent or guardian to do so on your behalf).
+This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes.
 
-**Security**
+This privacy policy is effective as of 2026-12-26
 
-The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information the Service Provider processes and maintains.
-
-**Changes**
-
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
-
-This privacy policy is effective as of 2025-10-10
-
-**Your Consent**
-
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
-
-**Contact Us**
+## Contact Us
 
 If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at emirrouapps@gmail.com.
 
